@@ -1,0 +1,50 @@
+{
+    "answers": {
+        "request001": {
+            "relevance": [
+                {
+                    "docid": 2,
+                    "rank": 1.0
+                },
+                {
+                    "docid": 0,
+                    "rank": 0.6000000238418579
+                },
+                {
+                    "docid": 1,
+                    "rank": 0.4000000059604645
+                }
+            ],
+            "result": true
+        },
+        "request002": {
+            "relevance": [
+                {
+                    "docid": 3,
+                    "rank": 1.0
+                }
+            ],
+            "result": true
+        },
+        "request003": {
+            "relevance": [
+                {
+                    "docid": 2,
+                    "rank": 1.0
+                },
+                {
+                    "docid": 0,
+                    "rank": 0.699999988079071
+                },
+                {
+                    "docid": 1,
+                    "rank": 0.30000001192092896
+                }
+            ],
+            "result": true
+        },
+        "request004": {
+            "result": false
+        }
+    }
+}

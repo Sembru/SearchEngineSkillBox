@@ -1,0 +1,19 @@
+# CLion
+.idea/
+
+# CMake build
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Build files
+*.exe
+*.dll
+*.lib
+*.obj
+*.pdb
+
+# OS
+.DS_Store
+Thumbs.db
